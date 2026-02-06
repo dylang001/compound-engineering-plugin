@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "every-marketplace": {
+      "source": {
+        "source": "directory",
+        "path": "."
+      }
+    }
+  },
+  "enabledPlugins": {
+    "compound-engineering@every-marketplace": true
+  }
+}
